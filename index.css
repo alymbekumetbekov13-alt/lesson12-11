@@ -1,0 +1,30 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.movies {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+body {
+  padding: 20px;
+}
+.movie {
+  width: 300px;
+}
+.movie img {
+  width: 300px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+.movie h4 {
+  font-size: 22px;
+  text-transform: uppercase;
+}
+
+
+
